@@ -1,0 +1,6 @@
+{
+  "name": "مراقب الاستخدام الذكي",
+  "description": "تطبيق احترافي لتتبع وقت الاستخدام والإنتاجية مع تحليلات بيانية دقيقة وقسم تعليمي عن الأمان الرقمي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Dashboard", "Analytics", "Productivity Tracker"]
+}
